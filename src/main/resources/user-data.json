@@ -1,0 +1,256 @@
+{
+    "status": 200,
+    "response": {
+        "result": [
+            {
+                "_bhTaken": "2026-05-13T04:07:57.366552",
+                "accessFlags": 65,
+                "aspref": 1468,
+                "clientCode": "9702197",
+                "endDate": "2051-01-01T02:59:00",
+                "grup": 3,
+                "isCm": 0,
+                "isTm": 1,
+                "lang": 0,
+                "login": "fg97ct_sma_8hsm0ah0",
+                "operationMask": 4,
+                "passwordExpirationDate": "1900-01-01T02:30:17",
+                "replact": 0,
+                "replid": 1055,
+                "replrev": 1055,
+                "smaFlags": 5,
+                "smaStatus": 0,
+                "startDate": "2024-12-10T03:01:00",
+                "throttleLimit": 30,
+                "throttleLimitClr": 30,
+                "userLevel": 3
+            },
+            {
+                "_bhTaken": "2026-05-13T04:07:57.372188",
+                "accessFlags": 197,
+                "aspref": 2041,
+                "clientCode": "9702000",
+                "endDate": "2051-01-01T02:59:00",
+                "grup": 3,
+                "isCm": 1,
+                "isTm": 1,
+                "lang": 0,
+                "login": "ft97bv_jb816cbfbyn6",
+                "operationMask": 1024,
+                "passwordExpirationDate": "1900-01-01T02:30:17",
+                "replact": 0,
+                "replid": 1628,
+                "replrev": 1628,
+                "smaFlags": 0,
+                "smaStatus": 0,
+                "startDate": "2024-12-13T03:01:00",
+                "throttleLimit": 30,
+                "throttleLimitClr": 30,
+                "userLevel": 2
+            },
+            {
+                "_bhTaken": "2026-05-13T04:07:57.362523",
+                "accessFlags": 1,
+                "aspref": 1102,
+                "clientCode": "9701000",
+                "endDate": "2051-01-01T02:59:00",
+                "grup": 3,
+                "isCm": 1,
+                "isTm": 1,
+                "lang": 0,
+                "login": "fg97btx2_sma_aaa",
+                "operationMask": 68,
+                "passwordExpirationDate": "1900-01-01T02:30:17",
+                "replact": 0,
+                "replid": 689,
+                "replrev": 689,
+                "smaFlags": 4,
+                "smaStatus": 0,
+                "startDate": "2024-11-22T08:50:41.907",
+                "throttleLimit": 30,
+                "throttleLimitClr": 30,
+                "userLevel": 2
+            },
+            {
+                "_bhTaken": "2026-05-13T04:07:57.38531",
+                "accessFlags": 1,
+                "aspref": 3475,
+                "clientCode": "9702273",
+                "endDate": "2051-01-01T02:59:00",
+                "grup": 3,
+                "isCm": 0,
+                "isTm": 1,
+                "lang": 0,
+                "login": "fw97ct_xo8wgyzd5vl4",
+                "operationMask": 68,
+                "passwordExpirationDate": "1900-01-01T02:30:17",
+                "replact": 0,
+                "replid": 3036,
+                "replrev": 3036,
+                "smaFlags": 1,
+                "smaStatus": 0,
+                "startDate": "2025-01-27T08:46:09.248",
+                "throttleLimit": 30,
+                "throttleLimitClr": 30,
+                "userLevel": 3
+            },
+            {
+                "_bhTaken": "2026-05-13T04:07:57.390267",
+                "accessFlags": 197,
+                "aspref": 4035,
+                "clientCode": "9702273",
+                "endDate": "2051-01-01T02:59:00",
+                "grup": 3,
+                "isCm": 0,
+                "isTm": 1,
+                "lang": 1,
+                "login": "ft97cm_sma_db5gnxhm",
+                "operationMask": 4,
+                "passwordExpirationDate": "1900-01-01T02:30:17",
+                "replact": 0,
+                "replid": 3571,
+                "replrev": 3571,
+                "smaFlags": 5,
+                "smaStatus": 0,
+                "startDate": "2025-02-13T08:46:38.774",
+                "throttleLimit": 30,
+                "throttleLimitClr": 30,
+                "userLevel": 3
+            }
+        ],
+        "meta": {
+            "fields": {
+                "_bhTaken": {
+                    "id": "_bhTaken",
+                    "key": false,
+                    "javaType": "java.time.LocalDateTime",
+                    "type": "string"
+                },
+                "accessFlags": {
+                    "id": "accessFlags",
+                    "key": false,
+                    "javaType": "java.lang.Long",
+                    "type": "number"
+                },
+                "aspref": {
+                    "id": "aspref",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "clientCode": {
+                    "id": "clientCode",
+                    "key": false,
+                    "javaType": "java.lang.String",
+                    "type": "string"
+                },
+                "endDate": {
+                    "id": "endDate",
+                    "key": false,
+                    "javaType": "java.time.LocalDateTime",
+                    "type": "string"
+                },
+                "grup": {
+                    "id": "grup",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "isCm": {
+                    "id": "isCm",
+                    "key": false,
+                    "javaType": "java.lang.Byte",
+                    "type": "number"
+                },
+                "isTm": {
+                    "id": "isTm",
+                    "key": false,
+                    "javaType": "java.lang.Byte",
+                    "type": "number"
+                },
+                "lang": {
+                    "id": "lang",
+                    "key": false,
+                    "javaType": "java.lang.Short",
+                    "type": "number"
+                },
+                "login": {
+                    "id": "login",
+                    "key": true,
+                    "javaType": "java.lang.String",
+                    "type": "string"
+                },
+                "operationMask": {
+                    "id": "operationMask",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "passwordExpirationDate": {
+                    "id": "passwordExpirationDate",
+                    "key": false,
+                    "javaType": "java.time.LocalDateTime",
+                    "type": "string"
+                },
+                "replact": {
+                    "id": "replact",
+                    "key": false,
+                    "javaType": "java.lang.Long",
+                    "type": "number"
+                },
+                "replid": {
+                    "id": "replid",
+                    "key": false,
+                    "javaType": "java.lang.Long",
+                    "type": "number"
+                },
+                "replrev": {
+                    "id": "replrev",
+                    "key": false,
+                    "javaType": "java.lang.Long",
+                    "type": "number"
+                },
+                "smaFlags": {
+                    "id": "smaFlags",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "smaStatus": {
+                    "id": "smaStatus",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "startDate": {
+                    "id": "startDate",
+                    "key": false,
+                    "javaType": "java.time.LocalDateTime",
+                    "type": "string"
+                },
+                "throttleLimit": {
+                    "id": "throttleLimit",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "throttleLimitClr": {
+                    "id": "throttleLimitClr",
+                    "key": false,
+                    "javaType": "java.lang.Integer",
+                    "type": "number"
+                },
+                "userLevel": {
+                    "id": "userLevel",
+                    "key": false,
+                    "javaType": "java.lang.Byte",
+                    "type": "number"
+                }
+            },
+            "entity": "com.moex.esb.blackhole.model.fo.cgate.refdataext.User"
+        },
+        "count": 3997,
+        "limit": 5,
+        "rollup": null
+    }
+}
